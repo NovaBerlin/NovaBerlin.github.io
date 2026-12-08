@@ -37,39 +37,39 @@
  * #E8526E / #C07830 defaults still apply when no override is set. The derived alpha
  * tints below are color-mix() over the (possibly overridden) accent. */
 .animfolio-container--format-02 {
-	--animfolio-accent-text: #C02545;
-	--animfolio-accent-hover: #D43A56;
+	--animfolio-accent-text: #526C8D;
+	--animfolio-accent-hover: #405875;
 	--animfolio-accent-light: color-mix(in srgb, var(--animfolio-accent, #E8526E) 8%, transparent);
 	--animfolio-accent-subtle: color-mix(in srgb, var(--animfolio-accent, #E8526E) 4%, transparent);
 	--animfolio-accent-shadow: color-mix(in srgb, var(--animfolio-accent, #E8526E) 30%, transparent);
 	--animfolio-accent-glow: color-mix(in srgb, var(--animfolio-accent, #E8526E) 12%, transparent);
-	--animfolio-on-accent: #fff;
-	--animfolio-bg: #FAF8F5;
-	--animfolio-bg-secondary: #F0ECE8;
-	--animfolio-bg-tertiary: #EBE5DD;
-	--animfolio-nav-bg: rgba(250, 248, 245, 0.9);
-	--animfolio-text: #1A1A1A;
-	--animfolio-text-secondary: #6B6560;
-	--animfolio-text-muted: #6b6560;
+	--animfolio-on-accent: #FFFFFF;
+	--animfolio-bg: #F4F2ED;
+	--animfolio-bg-secondary: #D8D5CD;
+	--animfolio-bg-tertiary: #E8E5DE;
+	--animfolio-nav-bg: rgba(244, 242, 237, 0.9);
+	--animfolio-text: #22242A;
+	--animfolio-text-secondary: #62636A;
+	--animfolio-text-muted: #77777A;
 	--animfolio-border: rgba(0, 0, 0, 0.08);
 }
 
 /* Light scheme. Base accent/secondary left to the injected values (see note above). */
 .animfolio-container--format-02.animfolio-container--light {
-	--animfolio-accent-text: #C02545;
-	--animfolio-accent-hover: #D43A56;
+	--animfolio-accent-text: #526C8D;
+	--animfolio-accent-hover: #405875;
 	--animfolio-accent-light: color-mix(in srgb, var(--animfolio-accent, #E8526E) 8%, transparent);
 	--animfolio-accent-subtle: color-mix(in srgb, var(--animfolio-accent, #E8526E) 4%, transparent);
 	--animfolio-accent-shadow: color-mix(in srgb, var(--animfolio-accent, #E8526E) 30%, transparent);
 	--animfolio-accent-glow: color-mix(in srgb, var(--animfolio-accent, #E8526E) 12%, transparent);
-	--animfolio-on-accent: #fff;
-	--animfolio-bg: #FAF8F5;
-	--animfolio-bg-secondary: #F0ECE8;
-	--animfolio-bg-tertiary: #EBE5DD;
-	--animfolio-nav-bg: rgba(250, 248, 245, 0.9);
-	--animfolio-text: #1A1A1A;
-	--animfolio-text-secondary: #6B6560;
-	--animfolio-text-muted: #6b6560;
+	--animfolio-on-accent: #FFFFFF;
+	--animfolio-bg: #F4F2ED;
+	--animfolio-bg-secondary: #D8D5CD;
+	--animfolio-bg-tertiary: #E8E5DE;
+	--animfolio-nav-bg: rgba(244, 242, 237, 0.9);
+	--animfolio-text: #22242A;
+	--animfolio-text-secondary: #62636A;
+	--animfolio-text-muted: #77777A;
 	--animfolio-border: rgba(0, 0, 0, 0.08);
 }
 
