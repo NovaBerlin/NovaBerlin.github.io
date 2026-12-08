@@ -519,3 +519,13 @@
 		padding: 1.25rem;
 	}
 }
+/* Custom button colors */
+.animfolio-container--format-02 .animfolio-button--primary {
+    background: #526C8D !important;
+    color: #FFFFFF !important;
+    box-shadow: none !important;
+}
+
+.animfolio-container--format-02 .animfolio-button--primary:hover {
+    background: #405875 !important;
+}
