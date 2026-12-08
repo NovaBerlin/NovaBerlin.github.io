@@ -554,5 +554,6 @@
 
 /* Typewriter cursor */
 .animfolio-container--format-02 .animfolio-hero__subtitle::after {
-    background-color: #526C8D !important;
+   color: #526C8D !important;
+background-color: transparent !important;
 }
