@@ -529,3 +529,19 @@
 .animfolio-container--format-02 .animfolio-button--primary:hover {
     background: #405875 !important;
 }
+/* Secondary button */
+.animfolio-container--format-02 .animfolio-button--secondary {
+    border-color: #526C8D !important;
+    color: #526C8D !important;
+}
+
+.animfolio-container--format-02 .animfolio-button--secondary:hover {
+    background: #526C8D !important;
+    color: #FFFFFF !important;
+}
+
+/* Active navigation link */
+.animfolio-container--format-02 .animfolio-nav__links a[aria-current="page"] {
+    border-color: #526C8D !important;
+    color: #526C8D !important;
+}
