@@ -545,3 +545,14 @@
     border-color: #526C8D !important;
     color: #526C8D !important;
 }
+/* Active navigation item */
+.animfolio-container--format-02 .animfolio-nav__links a[aria-current="true"],
+.animfolio-container--format-02 .animfolio-nav__links a[aria-current="page"] {
+    border-color: #526C8D !important;
+    color: #526C8D !important;
+}
+
+/* Typewriter cursor */
+.animfolio-container--format-02 .animfolio-hero__subtitle::after {
+    background-color: #526C8D !important;
+}
