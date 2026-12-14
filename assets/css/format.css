@@ -557,3 +557,124 @@
    color: #526C8D !important;
 background-color: transparent !important;
 }
+
+
+/* =========================================
+   V LIKE VULVA – PROJECT WITH KEY METRICS
+   ========================================= */
+
+/* Make project cards full width */
+#projects .animfolio-grid {
+    grid-template-columns: 1fr !important;
+}
+
+/* Three-column project layout */
+#projects .vvl-project {
+    display: grid;
+    grid-template-columns: 0.85fr 1.5fr 0.8fr;
+    gap: 28px;
+    align-items: stretch;
+    padding: 28px;
+}
+
+/* Project image */
+#projects .vvl-project__image {
+    min-width: 0;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+#projects .vvl-project__image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 260px;
+    max-height: 380px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* Project content */
+#projects .vvl-project__content {
+    min-width: 0;
+}
+
+#projects .vvl-project__eyebrow {
+    display: block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    color: #526C8D;
+    margin-bottom: 14px;
+}
+
+#projects .vvl-project__responsibilities {
+    margin-top: 22px;
+    font-size: 0.9rem;
+}
+
+/* Metrics column */
+#projects .vvl-project__metrics {
+    border-left: 1px solid #D8D5CD;
+    padding-left: 26px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 22px;
+}
+
+#projects .vvl-project__metric {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+#projects .vvl-project__metric strong {
+    font-size: 2rem;
+    line-height: 1.2;
+    color: #526C8D;
+    font-weight: 700;
+}
+
+#projects .vvl-project__metric span {
+    font-size: 0.85rem;
+    color: #555555;
+}
+
+/* Tablet layout */
+@media (max-width: 1000px) {
+    #projects .vvl-project {
+        grid-template-columns: 0.8fr 1.2fr;
+    }
+
+    #projects .vvl-project__metrics {
+        grid-column: 1 / -1;
+        border-left: none;
+        border-top: 1px solid #D8D5CD;
+        padding: 22px 0 0;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    #projects .vvl-project__metrics > .vvl-project__eyebrow {
+        grid-column: 1 / -1;
+    }
+}
+
+/* Mobile layout */
+@media (max-width: 650px) {
+    #projects .vvl-project {
+        grid-template-columns: 1fr;
+        padding: 18px;
+        gap: 22px;
+    }
+
+    #projects .vvl-project__image img {
+        height: 230px;
+        min-height: 0;
+    }
+
+    #projects .vvl-project__metrics {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
